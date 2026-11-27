@@ -1,0 +1,95 @@
+isbn;titre;prenom_auteur;nom_auteur;pays;prix;stock
+9782181960013;Les Misérables;Victor;Hugo;France;18.75;45
+9788637940265;Notre-Dame de Paris;Victor;Hugo;France;10.58;0
+9781615594078;Les Contemplations;Victor;Hugo;France;11.49;59
+9789593103413;Germinal;Émile;Zola;France;8.41;3
+9785255341928;L'Assommoir;Émile;Zola;France;23.32;15
+9788350305641;Au Bonheur des Dames;Émile;Zola;France;20.56;27
+9787672423884;L'Étranger;Albert;Camus;France;10.14;54
+9782871012269;La Peste;Albert;Camus;France;20.91;55
+9788018451462;La Chute;Albert;Camus;France;7.18;36
+9784893252880;Le Crime de l'Orient-Express;Agatha;Christie;Royaume-Uni;15.02;30
+9784303911718;Mort sur le Nil;Agatha;Christie;Royaume-Uni;17.94;0
+9784896383465;Ils étaient dix;Agatha;Christie;Royaume-Uni;21.29;40
+9781509839301;Pars vite et reviens tard;Fred;Vargas;France;14.71;26
+9785183473829;L'Homme à l'envers;Fred;Vargas;France;20.13;12
+9781165667010;Temps glaciaires;Fred;Vargas;France;17.48;48
+9783872624731;Fondation;Isaac;Asimov;États-Unis;13.99;49
+9780132677360;Les Robots;Isaac;Asimov;États-Unis;14.81;4
+9786872343098;La Fin de l'éternité;Isaac;Asimov;États-Unis;9.21;22
+9788820812191;Dune;Frank;Herbert;États-Unis;7.13;1
+9788820812191;Dune (édition poche);Frank;Herbert;États-Unis;9.90;12
+9789909169985;Le Messie de Dune;Frank;Herbert;États-Unis;19.47;23
+9786247510799;Les Enfants de Dune;Frank;Herbert;États-Unis;24.69;40
+9782513542784;1984;George;Orwell;Royaume-Uni;25.92;32
+9788412411824;La Ferme des animaux;George;Orwell;Royaume-Uni;18.19;31
+9784874016400;La Main gauche de la nuit;Ursula;Le Guin;États-Unis;11.56;43
+9787868011280;Les Dépossédés;Ursula;Le Guin;États-Unis;12.60;38
+9780450533158;La Quête d'Ewilan;Pierre;Bottero;France;19.60;33
+9782260256342;Le Pacte des Marchombres;Pierre;Bottero;France;20.32;37
+9783754330365;Harry Potter à l'école des sorciers;J.K.;Rowling;Royaume-Uni;18.92;22
+9788685014294;Harry Potter et la Chambre des secrets;J.K.;Rowling;Royaume-Uni;11.54;59
+9785698169340;Harry Potter et le Prisonnier d'Azkaban;J.K.;Rowling;Royaume-Uni;8.05;25
+9781595148465;Clean Code;Robert C.;Martin;États-Unis;54.52;31
+9786299468044;Clean Architecture;Robert C.;Martin;États-Unis;43.49;33
+9787387214895;The Clean Coder;Robert C.;Martin;États-Unis;36.57;36
+9782070360024;L'Étranger (Folio);Albert;Camus;France;7,90;20
+9783200379176;Refactoring;Martin;Fowler;Royaume-Uni;32.36;41
+9783201632870;Patterns of Enterprise Application Architecture;Martin;Fowler;Royaume-Uni;60.90;10
+9788895798687;UML Distilled;Martin;Fowler;Royaume-Uni;49.07;27
+9784873471434;Effective Java;Joshua;Bloch;États-Unis;61.30;26
+9786231665876;Java Puzzlers;Joshua;Bloch;États-Unis;41.09;3
+9787054668893;SQL for Smarties;Joe;Celko;États-Unis;31.24;22
+9785627298069;Joe Celko's Trees and Hierarchies in SQL;Joe;Celko;États-Unis;46.58;25
+9787204653755;SQL pour les nuls;Christophe;Thibierge;France;49.32;3
+9781708053100;Bien débuter en SQL;Christophe;Thibierge;France;56.40;15
+9783271937452;Intelligence artificielle : une approche moderne;Stuart;Russell;Royaume-Uni;63.19;51
+9789049663193;Human Compatible;Stuart;Russell;Royaume-Uni;50.81;47
+9780586518506;Astérix le Gaulois;René;Goscinny;France;7.57;52
+9787262849877;Le Petit Nicolas;René;Goscinny;France;19.42;25
+9781473799650;Astérix chez les Bretons;René;Goscinny;France;9.77;15
+9782253006329;Le Petit Prince;Antoine
+9784549480831;Tintin au Tibet;Hergé;Remi;Belgique;10.16;9
+9787701436349;On a marché sur la Lune;Hergé;Remi;Belgique;8.49;29
+9788557444313;Le Lotus bleu;Hergé;Remi;Belgique;9.34;31
+9787498941343;One Piece - Tome 1;Eiichirō;Oda;Japon;8.98;58
+9780842710947;One Piece - Tome 2;Eiichirō;Oda;Japon;9.28;0
+9787116719022;One Piece - Tome 3;Eiichirō;Oda;Japon;10.06;9
+9786999386774;Dragon Ball - Tome 1;Akira;Toriyama;Japon;12.25;3
+9781334123281;Dragon Ball - Tome 2;Akira;Toriyama;Japon;12.58;17
+9783447134936;Dr Slump - Tome 1;Akira;Toriyama;Japon;7.93;26
+9782102499471;Fou de pâtisserie;Cyril;Lignac;France;26.87;39
+9788771906594;La Cuisine de référence;Philippe;Etchebest;France;35.72;42
+9784902787429;Recettes de famille;Cyril;Lignac;France;24.65;59
+9785512567468;Bleu : histoire d'une couleur;Michel;Pastoureau;France;14.66;3
+9786808760385;Le Loup : une histoire culturelle;Michel;Pastoureau;France;6.64;18
+9782070612758;Le Horla;Guy;de Maupassant;France;4.50;-3
+9784824771093;Sapiens;Yuval Noah;Harari;Israël;18.41;38
+9781317127484;Homo Deus;Yuval Noah;Harari;Israël;20.17;33
+9782639821465;21 leçons pour le XXIe siècle;Yuval Noah;Harari;Israël;14.25;28
+9784997278755;La Vérité sur l'affaire Harry Quebert;Joël;Dicker;Suisse;24.68;15
+9783396360576;L'Énigme de la chambre 622;Joël;Dicker;Suisse;16.99;22
+9782895171870;Un avion sans elle;Michel;Bussi;France;13.66;48
+9784596158657;Nymphéas noirs;Michel;Bussi;France;20.42;53
+9784316117240;N'oublier jamais;Michel;Bussi;France;23.43;37
+9782386922219;Central Park;Guillaume;Musso;France;6.82;16
+9782374740748;La Jeune Fille et la Nuit;Guillaume;Musso;France;23.40;41
+9786474367136;L'Instant présent;Guillaume;Musso;France;9.08;58
+9786409097439;Stupeur et tremblements;Amélie;Nothomb;Belgique;17.40;16
+9782104709521;Hygiène de l'assassin;Amélie;Nothomb;Belgique;22.02;38
+9782858842474;Premier sang;Amélie;Nothomb;Belgique;24.18;45
+
+9782368516048;Chanson douce;Leïla;Slimani;Maroc;20.91;49
+9785137098593;Le Pays des autres;Leïla;Slimani;Maroc;8.38;41
+9786120047113;Les Années;Annie;Ernaux;France;18.92;50
+9788692617964;La Place;Annie;Ernaux;France;23.73;22
+9785158506431;L'Événement;Annie;Ernaux;France;6.56;11
+9789005329318;Les Fleurs du mal;Charles;Baudelaire;France;24.98;3
+9782904228421;Le Spleen de Paris;Charles;Baudelaire;France;10.06;50
+9783950240268;La Chanson de Roland;;Anonyme;;19.19;6
+;Le Roman de Renart;;Anonyme;;8.18;28
+;Le Problème à trois corps;Liu;Cixin;Chine;18.83;1
+9788478961183;La Forêt sombre;Liu;Cixin;Chine;11.43;35
+9786156545271;La Mort immortelle;Liu;Cixin;Chine;14.54;24
+9785280988516;Kotlin pour les développeurs Java;Martin;Fowler;Royaume-Uni;7.73;0
+9784945198327;Angular de A à Z;Christophe;Thibierge;France;13.01;0
