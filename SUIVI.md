@@ -5,11 +5,11 @@ Statuts : à faire · en cours · terminé · à corriger · validé
 | Exercice | Titre | Statut | Temps passé | Date de fin |
 |---|---|---|---|---|
 | N1-EX01 | Bonjour Java 25 | fait | 15 min|  27/11/2026|
-| N1-EX02 | FizzBuzz | à faire |  |  |
-| N1-EX03 | Calculs | à faire |  |  |
-| N1-EX04 | Fibonacci | à faire |  |  |
-| N1-EX05 | Conditions | à faire |  |  |
-| N1-EX06 | Table de multiplication | à faire |  |  |
+| N1-EX02 | FizzBuzz | fait | 20 min|  27/11/2026|
+| N1-EX03 | Calculs | fait | 25 min|  27/11/2026|
+| N1-EX04 | Fibonacci | faite | 45 min|  27/11/2026|
+| N1-EX05 | Conditions | faite | 20 min|  27/11/2026|
+| N1-EX06 | Table de multiplication | faite | 30 min|  27/11/2026|
 | N1-EX07 | Nombre mystère | à faire |  |  |
 | N2-EX01 | Inverser une chaîne | à faire |  |  |
 | N2-EX02 | Palindrome | à faire |  |  |
