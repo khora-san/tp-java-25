@@ -1,4 +1,4 @@
-package fr.tp.n1.ex05.conditions;
+package fr.tp.n1.ex05_conditions;
 
 import fr.tp.n1.ex05_conditions.Conditions;
 import org.junit.jupiter.api.Test;

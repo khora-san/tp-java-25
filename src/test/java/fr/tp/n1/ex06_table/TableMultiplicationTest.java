@@ -1,4 +1,4 @@
-package fr.tp.n1.ex06.table;
+package fr.tp.n1.ex06_table;
 
 import fr.tp.n1.ex06_table.TableMultiplication;
 import org.junit.jupiter.api.Test;

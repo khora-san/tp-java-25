@@ -7,18 +7,18 @@ Statuts : à faire · en cours · terminé · à corriger · validé
 | N1-EX01 | Bonjour Java 25 | fait | 15 min|  27/11/2026|
 | N1-EX02 | FizzBuzz | fait | 20 min|  27/11/2026|
 | N1-EX03 | Calculs | fait | 25 min|  27/11/2026|
-| N1-EX04 | Fibonacci | faite | 45 min|  27/11/2026|
-| N1-EX05 | Conditions | faite | 20 min|  27/11/2026|
-| N1-EX06 | Table de multiplication | faite | 30 min|  27/11/2026|
-| N1-EX07 | Nombre mystère | à faire |  |  |
-| N2-EX01 | Inverser une chaîne | à faire |  |  |
-| N2-EX02 | Palindrome | à faire |  |  |
-| N2-EX03 | Compter les voyelles | à faire |  |  |
-| N2-EX04 | Le mot le plus long | à faire |  |  |
-| N2-EX05 | Capitaliser | à faire |  |  |
-| N2-EX06 | Chiffre de César | à faire |  |  |
-| N2-EX07 | Anagrammes | à faire |  |  |
-| N2-EX08 | Statistiques | à faire |  |  |
+| N1-EX04 | Fibonacci | fait | 45 min|  27/11/2026|
+| N1-EX05 | Conditions | fait | 20 min|  27/11/2026|
+| N1-EX06 | Table de multiplication | fait | 30 min|  27/11/2026|
+| N1-EX07 | Nombre mystère | fait | 45 min |  29/11/2026|
+| N2-EX01 | Inverser une chaîne | fait | 30 min |  29/11/2026|
+| N2-EX02 | Palindrome | fait | 1 heure|  29/11/2026|
+| N2-EX03 | Compter les voyelles | fait | 20 min |  29/11/2026|
+| N2-EX04 | Le mot le plus long | fait | 35 min |  29/11/2026|
+| N2-EX05 | Capitaliser | fait | 35 min |  29/11/2026|
+| N2-EX06 | Chiffre de César | fait| 45 min |  29/11/2026|
+| N2-EX07 | Anagrammes | fait | 40 min |  29/11/2026|
+| N2-EX08 | Statistiques | fait | 35 min|  29/11/2026|
 | N2-EX09 | Tri à bulles | à faire |  |  |
 | N2-EX10 | Recherche dichotomique | à faire |  |  |
 | N2-EX11 ★ | Compression | à faire |  |  |

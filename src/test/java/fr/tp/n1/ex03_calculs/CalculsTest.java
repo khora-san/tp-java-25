@@ -1,4 +1,4 @@
-package fr.tp.n1.ex03.calculs;
+package fr.tp.n1.ex03_calculs;
 
 import fr.tp.n1.ex03_calculs.Calculs;
 import org.junit.jupiter.api.Test;

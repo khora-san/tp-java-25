@@ -1,4 +1,4 @@
-package fr.tp.n1.ex04.fibonacci;
+package fr.tp.n1.ex04_fibonacci;
 
 import fr.tp.n1.ex04_fibonacci.Fibonacci;
 import org.junit.jupiter.api.Test;

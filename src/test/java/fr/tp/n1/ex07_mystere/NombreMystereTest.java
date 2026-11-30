@@ -1,4 +1,4 @@
-package fr.tp.n1.ex07.mystere;
+package fr.tp.n1.ex07_mystere;
 
 import fr.tp.n1.ex07_mystere.NombreMystere;
 import org.junit.jupiter.api.Test;
