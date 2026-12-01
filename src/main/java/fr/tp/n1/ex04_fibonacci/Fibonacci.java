@@ -25,7 +25,7 @@ public class Fibonacci {
         if (n == 1 || n == 0) {
             return n;
         }
-        return termeRecursif(n-1) + termeRecursif(n-2);
+        return termeRecursif(n - 1) + termeRecursif(n - 2);
     }
 
     public static long[] premiers(int n) {
@@ -38,10 +38,11 @@ public class Fibonacci {
     }
 
     static void main() {
-        System.out.println(Arrays.toString(Fibonacci.premiers(8)));
+        System.out.println(Arrays.toString(Fibonacci.premiers(10)));
         //[0, 1, 1, 2, 3, 5, 8, 13]
         System.out.println(terme(45));
         System.out.println(termeRecursif(45));
+
     }
 
 }

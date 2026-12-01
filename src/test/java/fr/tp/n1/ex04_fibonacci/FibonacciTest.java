@@ -19,7 +19,7 @@ class FibonacciTest {
 
     @Test
     void grandTerme() {
-        assertEquals(12_586_269_025L, Fibonacci.terme(94));
+        assertEquals(12_586_269_025L, Fibonacci.terme(50));
     }
 
     @Test
