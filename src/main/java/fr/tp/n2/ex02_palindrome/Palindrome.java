@@ -15,15 +15,13 @@ public class Palindrome {
     }
 
     static boolean estPalindrome(String texte) {
-        boolean isPalindrome = true;
         texte = queLesLettres(texte);
         for (int i = 0; i < texte.length() / 2; i++) {
             if (texte.charAt(i) != texte.charAt(texte.length() - 1 - i)) {
-                isPalindrome = false;
-                break;
+                return false;
             }
         }
-        return isPalindrome;
+        return true;
     }
 }
 
