@@ -19,12 +19,12 @@ Statuts : à faire · en cours · terminé · à corriger · validé
 | N2-EX06 | Chiffre de César | fait| 45 min |  29/11/2026|
 | N2-EX07 | Anagrammes | fait | 40 min |  29/11/2026|
 | N2-EX08 | Statistiques | fait | 35 min|  29/11/2026|
-| N2-EX09 | Tri à bulles | à faire | 30 min |  30/11/2026|
-| N2-EX10 | Recherche dichotomique | à faire | 30 min |  30/11/2026|
-| N2-EX11 ★ | Compression | à faire | 45 min  |  30/11/2026|
-| N2-EX12 ★ | Fiche livre | à faire | 40 min |  30/11/2026|
-| N3-EX01 | La classe Livre | à faire |  |  |
-| N3-EX02 | equals et hashCode | à faire |  |  |
+| N2-EX09 | Tri à bulles | fait | 30 min |  30/11/2026|
+| N2-EX10 | Recherche dichotomique | fait | 30 min |  30/11/2026|
+| N2-EX11 ★ | Compression | fait | 45 min  |  30/11/2026|
+| N2-EX12 ★ | Fiche livre | fait | 40 min |  30/11/2026|
+| N3-EX01 | La classe Livre | fait | 45 min |  01/12/2026|
+| N3-EX02 | equals et hashCode | fait | 40 min |  01/12/2026|
 | N3-EX03 | Record Auteur | à faire |  |  |
 | N3-EX04 | Enum StatutCommande | à faire |  |  |
 | N3-EX05 | Héritage : les articles | à faire |  |  |

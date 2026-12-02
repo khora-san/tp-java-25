@@ -4,15 +4,22 @@ import java.text.NumberFormat;
 import java.util.Locale;
 
 public class FicheLivre {
+//    public static String fiche(String titre, String auteur, double prix) {
+//
+//        String prixFormate = String.format("%.2f", prix);
+//
+//        StringBuilder bloc = new StringBuilder();
+//        bloc.append("Titre  : ").append(titre).append("\n")
+//                .append("Auteur : ").append(auteur).append("\n")
+//                .append("Prix   : ").append(prixFormate).append(" €");
+//        return bloc.toString();
+//    }
+
     public static String fiche(String titre, String auteur, double prix) {
-
-        String prixFormate = String.format("%.2f", prix);
-
-        StringBuilder bloc = new StringBuilder();
-        bloc.append("Titre  : ").append(titre).append("\n")
-                .append("Auteur : ").append(auteur).append("\n")
-                .append("Prix   : ").append(prixFormate).append(" €");
-        return bloc.toString();
+        return """
+                Titre  : %s
+                Auteur : %s
+                Prix   : %s €""".formatted(titre, auteur, String.format(Locale.FRANCE, "%.2f", prix));
     }
 
     static void main() {
